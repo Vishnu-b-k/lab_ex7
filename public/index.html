@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Esports Management — Inventory</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&display=swap" rel="stylesheet">
+ 
+</head>
+<body class="font-orbitron bg-gradient-to-r from-indigo-800 to-purple-900 bg-opacity-90 backdrop-blur-sm min-h-screen p-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="bg-white p-6 rounded-lg shadow">
+      <h1 class="text-2xl font-semibold mb-4">Esports Events & Tournaments</h1>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-3 mb-4">
+        <input id="searchQ" type="text" placeholder="Search title or game (q)" class="border rounded p-2" />
+        <select id="gameSelect" class="border rounded p-2">
+          <option value="">All Games</option>
+          <option>Apex Legends</option>
+          <option>Valorant</option>
+          <option>CS2</option>
+          <option>Mobile Legends</option>
+          <option>Rocket League</option>
+          <option>Dota 2</option>
+          <option>Street Fighter</option>
+          <option>Halo</option>
+          <option>PUBG</option>
+          <option>League of Legends</option>
+          <option>FIFA</option>
+        </select>
+        <select id="regionSelect" class="border rounded p-2">
+          <option value="">All Regions</option>
+          <option>NA</option>
+          <option>EU</option>
+          <option>ASIA</option>
+          <option>SEA</option>
+          <option>LATAM</option>
+          <option>GLOBAL</option>
+        </select>
+        <select id="statusSelect" class="border rounded p-2">
+          <option value="">Any Status</option>
+          <option>upcoming</option>
+          <option>completed</option>
+        </select>
+      </div>
+
+      <div class="flex gap-3 mb-4">
+        <input id="teamInput" type="text" placeholder="Team contains..." class="border rounded p-2 flex-1" />
+        <input id="maxPrize" type="number" placeholder="Max prize (number)" class="border rounded p-2 w-48" />
+        <button id="searchBtn" class="bg-blue-600 text-white px-4 py-2 rounded">Search</button>
+        <button id="resetBtn" class="bg-gray-200 px-4 py-2 rounded">Reset</button>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="min-w-full border-collapse">
+          <thead>
+            <tr class="bg-gray-100">
+              <th class="p-2 border">ID</th>
+              <th class="p-2 border">Title</th>
+              <th class="p-2 border">Game</th>
+              <th class="p-2 border">Region</th>
+              <th class="p-2 border">Prize</th>
+              <th class="p-2 border">Date</th>
+              <th class="p-2 border">Status</th>
+              <th class="p-2 border">Teams</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <div id="message" class="mt-4 text-sm text-gray-600"></div>
+    </div>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
